@@ -25,9 +25,13 @@ import (
 )
 
 func TestSchedulerJobPubsubExample(t *testing.T) {
-	example := tft.NewTFBlueprintTest(t)
+	jobName := "integration-test-cloud-scheduler-pubsub"
+	example := tft.NewTFBlueprintTest(t,
+		tft.WithVars(map[string]interface{}{
+			"name": jobName,
+		}),
+	)
 	projectID := example.GetTFSetupStringOutput("project_id")
-	jobName := example.GetTFSetupStringOutput("name")
 
 	example.DefineVerify(func(assert *assert.Assertions) {
 		example.DefaultVerify(assert)
