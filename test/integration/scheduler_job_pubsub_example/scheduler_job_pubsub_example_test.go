@@ -17,6 +17,7 @@ package multiple_buckets
 import (
 	"fmt"
 	"testing"
+	"time"
 
 	"github.com/GoogleCloudPlatform/cloud-foundation-toolkit/infra/blueprint-test/pkg/gcloud"
 	"github.com/GoogleCloudPlatform/cloud-foundation-toolkit/infra/blueprint-test/pkg/tft"
@@ -30,6 +31,9 @@ func TestSchedulerJobPubsubExample(t *testing.T) {
 		tft.WithVars(map[string]interface{}{
 			"name": jobName,
 		}),
+		tft.WithRetryableTerraformErrors(map[string]string{
+			".*sync mutate calls cannot be queued.*": "Transient Cloud Scheduler 409 during concurrent job execution",
+		}, 5, 10*time.Second),
 	)
 	projectID := example.GetTFSetupStringOutput("project_id")
 
