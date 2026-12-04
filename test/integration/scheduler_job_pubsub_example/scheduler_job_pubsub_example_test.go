@@ -32,8 +32,8 @@ func TestSchedulerJobPubsubExample(t *testing.T) {
 			"name": jobName,
 		}),
 		tft.WithRetryableTerraformErrors(map[string]string{
-			".*sync mutate calls cannot be queued.*": "Transient Cloud Scheduler 409 during concurrent job execution",
-		}, 5, 10*time.Second),
+			".*sync mutate calls cannot be queued.*": "Transient Cloud Scheduler 409 while internal post-create LRO completes",
+		}, 20, 30*time.Second),
 	)
 	projectID := example.GetTFSetupStringOutput("project_id")
 
