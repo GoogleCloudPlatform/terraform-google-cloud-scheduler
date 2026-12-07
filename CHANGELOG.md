@@ -8,6 +8,18 @@ and this project adheres to
 [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 This changelog is generated automatically based on [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/).
 
+## [0.2.0](https://github.com/GoogleCloudPlatform/terraform-google-cloud-scheduler/compare/v0.1.1...v0.2.0) (2026-12-07)
+
+
+### Features
+
+* **deps:** Update Terraform google to v8 ([#15](https://github.com/GoogleCloudPlatform/terraform-google-cloud-scheduler/issues/15)) ([73694cf](https://github.com/GoogleCloudPlatform/terraform-google-cloud-scheduler/commit/73694cfb405c631dc8f20476d6d4699d5f23aaac))
+
+
+### Bug Fixes
+
+* add missing trailing newlines and run all integration tests ([#36](https://github.com/GoogleCloudPlatform/terraform-google-cloud-scheduler/issues/36)) ([860e65c](https://github.com/GoogleCloudPlatform/terraform-google-cloud-scheduler/commit/860e65c509f4fb969054a41392635bb1d4835e8f))
+
 ## [0.1.1](https://github.com/GoogleCloudPlatform/terraform-google-cloud-scheduler/compare/v0.1.0...v0.1.1) (2026-02-11)
 
 
