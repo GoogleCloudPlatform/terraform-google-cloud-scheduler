@@ -21,7 +21,7 @@ module "cloud_scheduler" {
   description      = "Sample Cloud scheduler"
   project_id       = var.project_id
   location         = "us-central1"
-  schedule         = "*/4 * * * *"
+  schedule         = "0 0 1 1 *"
   attempt_deadline = "30s"
 
   retry_config = {
